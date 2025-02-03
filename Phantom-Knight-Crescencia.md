@@ -2,7 +2,7 @@
 A swordmaster who can perform rapid melee attacks and launch hard-hitting projectiles.
 
 ## Bio
-Faction: Phantom Knights
+Faction: Phantom Knights\n
 Classification: Miniboss
 
 
