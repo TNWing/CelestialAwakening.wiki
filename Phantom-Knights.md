@@ -1,0 +1,1 @@
+The phantom knights are a group of minibosses that can appear on certain nights.
