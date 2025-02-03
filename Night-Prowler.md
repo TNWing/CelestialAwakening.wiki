@@ -8,5 +8,6 @@ Classification: Standard Enemy
 
 
 ## Abilities
+### Basic Melee Attack
 ### Shadow Leap
 Prepares to pounce on the target. There is a chance the prowler will meld into the shadows and reappear behind the target.
