@@ -1,5 +1,5 @@
 # Summary
-An early-game armor set made from dying light essence. Can be upgraded into stronger armor.
+An mid-game armor set made from dying light essence. Can be upgraded into stronger armor.
 
 # Stats (Armor Points/Toughness)
 Helmet: 2/0
