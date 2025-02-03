@@ -1,0 +1,22 @@
+# Summary
+An early-game armor set made from moonstones.
+
+# Stats (Armor Points/Toughness)
+Helmet: 2/0
+Chestplate: 3/1
+Leggings: 3/1
+Boots: 2/0
+Total: 10/2
+
+# Full Set Effects
+## Blessed Night
+Grants the player various buffs depending on the moon phase.
+
+## Orbiter
+When attacked, creates a comet that follows the wearer.
+
+After a short delay, the comet will launch itself at the nearest enemy, or if there are no valid targets, will be consumed to restore health.
+
+# Piece Effect
+## Lunar Resonance
+Chance to gain moonstones upon breaking dirt or fishing
