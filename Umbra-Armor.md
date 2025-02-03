@@ -1,5 +1,5 @@
 # Summary
-An early-game armor set made from ebony fur. Can be upgraded into stronger armor.
+A mid-game armor set made from ebony fur. Can be upgraded into stronger armor.
 
 # Stats (Armor Points/Toughness)
 Helmet: 2/0
