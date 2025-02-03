@@ -9,6 +9,9 @@ A rock that can be found mixed with various plant life.
 # Dying Light Essence
 Dropped from transcendents.
 
+# Ebbony Fur
+Dropped from night prowlers.
+
 # Midnight Iron
 Iron that has undergone a magical transformation.
 
