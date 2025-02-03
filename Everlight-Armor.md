@@ -18,6 +18,7 @@ Heal periodically scaling with your current health.
 
 ## Star Gazer
 Apply glowing to attackers.
+
 For each nearby glowing entity, gain additional damage reduction.
 
 # Piece Effect
