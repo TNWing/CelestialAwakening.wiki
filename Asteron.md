@@ -1,5 +1,5 @@
 #Summary
-A low-level transcendent. Often one of the first invaders one would encounter.
+A low-level melee transcendent. Often one of the first invaders one would encounter.
 
 ## Bio
 Faction: Transcendents
