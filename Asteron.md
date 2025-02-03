@@ -8,5 +8,6 @@ Classification: Standard Enemy
 
 
 ## Abilities
+### Basic Melee Attack
 ### Piercing Rays
 Summons 3 beams of light that strike an area in front of the transcendent.
