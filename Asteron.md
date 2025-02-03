@@ -3,4 +3,10 @@ A low-level transcendent. Often one of the first invaders one would encounter.
 
 ## Bio
 Faction: Transcendents
+
 Classification: Standard Enemy
+
+
+## Abilities
+### Piercing Rays
+Summons 3 beams of light that strike an area in front of the transcendent.
