@@ -3,9 +3,13 @@ An early-game armor set made from moonstones.
 
 # Stats (Armor Points/Toughness)
 Helmet: 2/0
+
 Chestplate: 3/1
+
 Leggings: 3/1
+
 Boots: 2/0
+
 Total: 10/2
 
 # Full Set Effects
