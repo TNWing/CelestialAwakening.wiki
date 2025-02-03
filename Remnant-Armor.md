@@ -1,5 +1,5 @@
 # Summary
-An mid-game armor set made from dying light essence. Can be upgraded into stronger armor.
+A mid-game armor set made from dying light essence. Can be upgraded into stronger armor.
 
 # Stats (Armor Points/Toughness)
 Helmet: 2/0
