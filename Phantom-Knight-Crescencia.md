@@ -8,6 +8,7 @@ Classification: Miniboss
 
 
 ## Abilities
+### Basic Melee Attack
 ### Crescent Whirlwind
 Crescencia slows down and starts spinning, dealing damage to anything nearby. Periodically, Crescencia will launch a ring of crescents outward.
 ### Strikethrough
