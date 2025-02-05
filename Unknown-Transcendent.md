@@ -7,7 +7,7 @@ Faction: Transcendents
 Classification: Non-interactable Enemy
 
 ## Abilities
-### Celestial Projection
+### Astral Projection
 Periodically, manifests itself in the sky during the day.
 
 Players have a short time to hide before the transcendent locks onto anyone out in the open.
