@@ -11,4 +11,4 @@ Landing a fully charged attack will unleash a crescent strike (if the attack was
 
 Strike and wave are short-range projectiles that can pierce enemies.
 
-Strike and wave have individual cooldowns of 5 seconds
+Strike and wave have individual cooldowns of 5 seconds.
