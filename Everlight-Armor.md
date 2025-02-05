@@ -1,10 +1,10 @@
 # Summary
-An end-game armor upgraded from remnant armor. Heavily focused on defense.
+An end-game armor upgraded from remnant armor. Heavily focused on high defense against swarms of enemies.
 
 # Stats (Armor Points/Toughness)
 Helmet: 2/3
 
-Chestplate: 5/2
+Chestplate: 6/2
 
 Leggings: 5/2
 
