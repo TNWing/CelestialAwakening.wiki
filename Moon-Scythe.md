@@ -3,6 +3,7 @@ A mid-game weapon made from moonstones and iron.
 
 ## Stats
 Damage: 6.5
+
 Attack Speed: 1.2
 
 ## Effects
