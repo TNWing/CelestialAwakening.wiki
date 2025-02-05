@@ -17,9 +17,11 @@ Total: 10/2
 Grants the player various buffs depending on the moon phase.
 
 ## Orbiter
-When attacked, creates a comet that follows the wearer.
+When attacked, summon a comet that follows the wearer.
 
-After a short delay, the comet will launch itself at the nearest enemy, or if there are no valid targets, will be consumed to restore health.
+After a short delay, the comet will launch itself at the nearest enemy.
+
+If there are no valid targets, the comet will be consumed to restore health.
 
 # Piece Effect
 ## Lunar Resonance
