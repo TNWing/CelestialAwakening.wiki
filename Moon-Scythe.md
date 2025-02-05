@@ -2,7 +2,8 @@
 A mid-game weapon made from moonstones and iron.
 
 ## Stats
-Damage: 5.5
+Damage: 6.5
+Attack Speed: 1.2
 
 ## Effects
 Landing a fully charged attack will unleash a crescent strike (if the attack was a critical hit) or crescent wave (if the attack was not a critical hit).
