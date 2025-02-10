@@ -1,5 +1,6 @@
 # Summary
 Category: Debuff
+
 Source: Transcendents
 
 ## Effect
