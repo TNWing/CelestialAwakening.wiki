@@ -2,8 +2,7 @@
 A bow with faster draw speed but weaker power.
 
 ## Stats
-Damage: 87.5% of vanilla bow damage.
-
+Base Damage: 5.25
 Charge Time: 0.75 seconds
 
 ## Effects
