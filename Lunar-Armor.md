@@ -25,4 +25,11 @@ If there are no valid targets, the comet will be consumed to restore health.
 
 # Piece Effect
 ## Lunar Resonance
-Chance to gain moonstones upon breaking dirt or fishing
+Chance to gain various items upon breaking dirt or fishing.
+
+Fishing Item List
+* Moonstones
+* Lunar Scales
+
+Dirt Item List
+* Moonstones
