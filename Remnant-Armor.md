@@ -10,7 +10,7 @@ Leggings: 5/0
 
 Boots: 2/0
 
-Total: 12/0
+Total: 14/0
 
 # Full Set Effects
 ## Collapse
