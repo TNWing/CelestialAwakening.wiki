@@ -24,3 +24,8 @@ Speeds up the growth and breeding recovery period of nearby animals.
 # Piece Effect
 ## Life Absorption
 Chance to gain various items when harvesting crops or slaughtering animals.
+Crop Drops
+* Sunstones
+Animal Drops
+* Sunstones
+* Bones
