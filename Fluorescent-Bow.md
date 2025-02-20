@@ -6,4 +6,7 @@ Base Damage: 5.25
 Charge Time: 0.75 seconds
 
 ## Effects
+### Dangersense
 Upon nocking an arrow, apply glowing to all nearby entities (excluding invisible entities).
+### Revealing Shot
+When an arrow hits an entity, deal a burst of damage and reveal all entities near the target.
