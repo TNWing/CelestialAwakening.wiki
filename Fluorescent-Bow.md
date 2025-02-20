@@ -1,5 +1,5 @@
 # Summary
-A bow with faster draw speed but weaker power.
+A bow with faster draw speed but weaker power, with abilities that provide information to the user.
 
 ## Stats
 Base Damage: 5.25
