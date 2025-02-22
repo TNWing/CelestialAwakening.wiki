@@ -1,5 +1,5 @@
 # Summary
-An end-game armor upgraded from remnant armor. Heavily focused on high defense against swarms of enemies.
+A defensive end-game armor upgraded from remnant armor, specializing against swarms of enemies.
 
 # Stats (Armor Points/Toughness)
 Helmet: 2/3
