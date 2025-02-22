@@ -1,5 +1,5 @@
 # Summary
-An end-game armor upgraded from umbra armor using midnight iron. Focused on dueling mobs.
+A balanced end-game armor upgraded from umbra armor using midnight iron, with a focus on dueling mobs.
 
 # Stats (Armor Points/Toughness)
 Helmet: 2/1
