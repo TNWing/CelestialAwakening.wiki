@@ -3,6 +3,7 @@ A bow with faster draw speed but weaker power and range. It has various abilitie
 
 ## Stats
 Base Damage: 5.25
+
 Charge Time: 0.75 seconds
 
 ## Effects
