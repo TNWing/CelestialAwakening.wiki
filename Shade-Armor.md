@@ -22,5 +22,5 @@ Each instance of damage taken is delayed.
 When an instance of damage is dealt, the amount is reduced based on how far the wearer is from when they were hit.
 
 # Piece Effect
-## (Name Pending)
+## Expanding Darkness
 Increases attack range.
