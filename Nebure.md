@@ -9,4 +9,4 @@ Classification: Elite Enemy
 
 ## Implemented Abilities
 ### Solar Expansion
-Deals damage in a donut shaped area in rapid succession. Applies purifying flames.
+Deals damage in multiple donut shaped areas in rapid succession. Applies purifying flames.
