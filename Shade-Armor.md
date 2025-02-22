@@ -1,5 +1,5 @@
 # Summary
-An end-game armor upgraded from umbra armor. Focused on outranging mobs. (CURRENTLY UNOBTAINABLE)
+An offensive end-game armor upgraded from umbra armor. Focused on outranging mobs. (CURRENTLY UNOBTAINABLE)
 
 # Stats (Armor Points/Toughness)
 Helmet: 0/1
