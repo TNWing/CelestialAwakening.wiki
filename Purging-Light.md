@@ -1,7 +1,7 @@
 # Summary
 Category: Debuff
 
-Source: Transcendents
+Sources: Transcendents
 
 ## Effect
 When Purging Light expires, remove 1 random buff from the target.
