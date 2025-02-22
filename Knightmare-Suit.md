@@ -18,7 +18,7 @@ Successful attacks will decrease the damage taken from the next attack.
 Blocking attacks will increase the damage of your next attack.
 
 ## Honor Duel
-Hitting the same enemy multiple times applies Honor Duel to the user
+Hitting an enemy applies Honor Duel to the user
 
 Decreases damage taken from all other enemies.
 
