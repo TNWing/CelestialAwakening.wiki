@@ -8,7 +8,9 @@ Classification: Miniboss
 
 ## Stats
 Health: 225
+
 Armor: 9
+
 Armor Toughness: 6
 
 ## Abilities
