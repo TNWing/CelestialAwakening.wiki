@@ -6,6 +6,12 @@ Faction: Night Prowlers
 
 Classification: Standard Enemy
 
+## Stats
+Health: 8
+
+Armor: 1
+
+Armor Toughness: 1
 
 ## Abilities
 ### Basic Melee Attack
