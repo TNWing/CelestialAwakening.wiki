@@ -8,7 +8,9 @@ Classification: Standard Enemy
 
 ## Stats
 Health: 20
+
 Armor: 4
+
 Armor Toughness: 0
 
 ## Abilities
