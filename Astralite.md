@@ -13,6 +13,7 @@ Armor: 4
 
 Armor Toughness: 0
 
+
 ## Abilities
 ### Shining Orb
 Launches a slow-moving orb at its target. After a short delay, or upon colliding with something, the orb explodes.
