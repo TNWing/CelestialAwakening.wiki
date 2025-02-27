@@ -7,7 +7,7 @@ Faction: Night Prowlers
 Classification: Standard Enemy
 
 ## Stats
-Health: 8
+Health: 28
 
 Armor: 1
 
