@@ -16,6 +16,7 @@ Armor Toughness: 6
 ## Abilities
 ### Slice
 Attempts to deal damage to a nearby entity.
+
 After a certain HP threshold, attempts will spawn slow-moving crescents.
 ### Crescent Whirlwind
 Slows down and starts spinning, dealing damage to anything nearby. Periodically, Crescencia will launch a ring of crescents outward.
