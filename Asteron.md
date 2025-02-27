@@ -6,6 +6,10 @@ Faction: Transcendents
 
 Classification: Standard Enemy
 
+## Stats
+Health: 20
+Armor: 6
+Armor Toughness: 1
 
 ## Abilities
 ### Basic Melee Attack
