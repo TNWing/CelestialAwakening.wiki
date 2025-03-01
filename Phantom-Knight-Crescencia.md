@@ -7,7 +7,7 @@ Faction: Phantom Knights
 Classification: Miniboss
 
 ## Stats
-Health: 225
+Health: 240
 
 Armor: 9
 
