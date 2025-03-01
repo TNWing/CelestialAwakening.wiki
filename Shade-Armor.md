@@ -12,6 +12,8 @@ Boots: 0/1
 
 Total: 2/2
 
+Each piece grants an additional 0.025 movement speed.
+
 # Full Set Effects
 ## Shadow Strike
 Increases damage dealt based on distance from the target.
