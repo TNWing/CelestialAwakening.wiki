@@ -2,8 +2,7 @@
 A bow with faster draw speed but weaker power and range. It has various abilities that provide information to the user.
 
 ## Stats
-Base Damage: 5.25
-
+Base Damage: 87.5% of a regular bow.
 Charge Time: 0.75 seconds
 
 ## Effects
