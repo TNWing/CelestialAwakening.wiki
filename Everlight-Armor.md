@@ -19,7 +19,7 @@ Heal periodically scaling with your current health.
 ## Star Gazer
 Apply glowing to attackers.
 
-If the attacker is immune to glowing, instead heal 0.1 HP.
+If the attacker is immune to glowing, heal 0.1 HP.
 
 For each nearby glowing entity, gain additional damage reduction.
 
