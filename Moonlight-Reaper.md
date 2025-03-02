@@ -14,7 +14,7 @@ Each Lunar Orb reduces the cooldown of strike and wave by 0.25 seconds.
 
 At 6 orbs, summon 2 weaker crescents when performing a strike or wave.
 
-Lose 1 Lunar Orb 10 seconds after not gaining one.
+Lose 1 Lunar Orb 10 seconds after not gaining or losing an orb.
 
 
 ### Crescent Strike/Crescent Wave
