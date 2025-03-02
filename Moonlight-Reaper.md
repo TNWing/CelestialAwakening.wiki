@@ -7,7 +7,7 @@ Damage: 7.5
 Attack Speed: 1.3
 
 ## Effects
-###Harvest Moon
+### Harvest Moon
 Kills restore hunger and saturation, and grant 1 Lunar Orb (up to 6).
 
 Each Lunar Orb reduces the cooldown of strike and wave by 0.25 seconds.
