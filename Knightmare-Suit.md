@@ -24,7 +24,7 @@ Decreases damage taken from all other enemies.
 
 Decreases damage dealt to all other enemies.
 
-Honor Duel is removed if the user or the target is killed.
+Honor Duel is removed if the user or the target is killed, or if the distance between the two grows too large.
 
 # Piece Effect
 ## Infamy
