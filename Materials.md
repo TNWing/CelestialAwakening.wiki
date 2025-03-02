@@ -16,5 +16,3 @@ Dropped from night prowlers.
 Iron that has undergone a magical transformation.
 
 Converted from iron ingots left on the ground at midnight.
-
-Can be dropped from Phantom Knights.
