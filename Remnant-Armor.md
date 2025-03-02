@@ -14,7 +14,7 @@ Total: 14/0
 
 # Full Set Effects
 ## Collapse
-Critical hits will deal splash damage.
+Critical hits will pull in nearby entities and deal splash damage.
 
 ## Final Light
 Upon falling below 20% of your max HP, gain resistance and a multiplicative buff to attack damage and attack speed.
