@@ -17,7 +17,7 @@ Total: 12/0
 Hitting an enemy below 50% HP will grant a speed boost to the wearer.
 
 ## Cursed Light
-Apply weakness to attackers.
+Apply Weakness 2 to attackers. In addition, damage nearby entities and apply Weakness 1 to them.
 
 # Piece Effect
 ## Dread
