@@ -9,7 +9,7 @@ A rock that can be found mixed with various plant life.
 # Dying Light Essence
 Dropped from transcendents.
 
-# Ebony Fur
+# Onyx Fur
 Dropped from night prowlers.
 
 # Midnight Iron
