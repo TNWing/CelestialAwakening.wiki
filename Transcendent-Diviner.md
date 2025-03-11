@@ -15,7 +15,7 @@ Players have a short time to hide before the transcendent locks onto anyone out 
 Targets will be afflicted with Celestial Beacon, spawning other transcendents near them. Furthermore, for each target scanned, the diviner will grow in strength.
 
 ### Heatwave
-With sufficient power, the transcendent can burn the area surrounding its targets, igniting them and altering the nearby landscape.
+With sufficient power, the diviner can burn the area surrounding its targets, igniting them and altering the nearby landscape.
 
 ### Age of Darkness
-With sufficient power, can seize control of the sun temporarily, causing a global decrease in sky light levels.
+With sufficient power, the diviner can seize control of the sun temporarily, causing a global decrease in sky light levels.
