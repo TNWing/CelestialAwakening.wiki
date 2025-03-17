@@ -10,7 +10,7 @@ Cooldown of 7.5 seconds.
 ### Shining Ray (Right Click)
 Summons a ray in the direction you are looking at.
 
-Upon colliding with an entity or block, the ray detonates, dealing damage to enemies and healing allies in a 2 block range.
+Upon colliding with an entity or block, the ray detonates, dealing damage to enemies and healing allies within a 2 block range of the entire ray.
 
 Cooldown of 11 seconds.
 
