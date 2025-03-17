@@ -26,7 +26,7 @@ Fires off 2 crescents aimed to the left and right of the target. After a short d
 Fires off a series of rotating crescents that can disable shields.
 
 ## Drops
-400 XP
-8-12 Emeralds
-2 Diamonds
-1 Lunula Rock
+* 400 XP
+* 8-12 Emeralds
+* 2 Diamonds
+* 1 Lunula Rock
