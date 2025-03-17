@@ -22,6 +22,6 @@ Summon rapidly spinning translucent rays. Once the rays stop spinning, they soli
 Deals damage in multiple donut shaped areas in rapid succession. Applies purifying flames.
 
 ## Drops
-40 XP
-5-8 Dying Light Essence
-1 Shimmer Cube
+* 40 XP
+* 5-8 Dying Light Essence
+* 1 Shimmer Cube
