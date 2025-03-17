@@ -6,6 +6,13 @@ Faction: Transcendents
 
 Classification: Elite Enemy
 
+## Stats
+Health: 60
+
+Armor: 5
+
+Armor Toughness: 3
+
 ## Abilities
 ### Gleaming Ray
 Weak hitscan attack.
