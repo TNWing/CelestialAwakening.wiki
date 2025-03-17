@@ -12,7 +12,7 @@ Summons a ray in the direction you are looking at.
 
 Upon colliding with an entity or block, the ray detonates, dealing damage to enemies and healing allies in a 2 block range.
 
-Cooldown of 11 seconds",
+Cooldown of 11 seconds.
 
 
 
