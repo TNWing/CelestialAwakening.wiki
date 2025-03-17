@@ -1,5 +1,5 @@
 # Summary
-A mid-level ranged transcendent.
+A mid-level ranged transcendent. Can be summoned in the world once the transcendents accumulate enough power.
 
 ## Bio
 Faction: Transcendents
