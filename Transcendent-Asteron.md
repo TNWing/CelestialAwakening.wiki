@@ -17,3 +17,7 @@ Armor Toughness: 1
 ### Basic Melee Attack
 ### Piercing Rays
 Summons 3 beams of light that strike an area in front of the transcendent.
+
+## Drops
+* 12 XP
+* 2-3 Dying Light Essence
