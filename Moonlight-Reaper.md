@@ -1,5 +1,5 @@
 # Summary
-A end-game weapon upgraded from a Moon Scythe.
+A end-game weapon obtained by combining a moon scythe, a lunula rock, and a netherite ingot in a smithing table.
 
 ## Stats
 Damage: 7.5
