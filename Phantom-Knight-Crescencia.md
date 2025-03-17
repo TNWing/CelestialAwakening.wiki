@@ -24,3 +24,9 @@ Slows down and starts spinning, dealing damage to anything nearby. Periodically,
 Fires off 2 crescents aimed to the left and right of the target. After a short delay, one of the crescents will redirect towards the target, while the knight will teleport to the other one before dashing towards the target.
 ### Moon Cutter
 Fires off a series of rotating crescents that can disable shields.
+
+## Drops
+400 XP
+8-12 Emeralds
+2 Diamonds
+1 Lunula Rock
