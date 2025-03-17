@@ -1,4 +1,3 @@
-# NOT FULLY IMPLEMENTED. CURRENTLY ONLY SPAWNABLE VIA COMMANDS
 # Summary
 A mid-level ranged transcendent.
 
