@@ -1,5 +1,5 @@
 # Summary
-A mid-game magic weapon.
+A mid-game magic weapon made from a shimmer cube.
 
 ## Abilities
 ### Searing Flash (Left Click)
