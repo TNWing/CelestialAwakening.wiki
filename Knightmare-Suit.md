@@ -13,10 +13,6 @@ Boots: 2/1
 Total: 14/4
 
 # Full Set Effects
-## Sword & Shield (Not currently implemented)
-Successful attacks will decrease the damage taken from the next attack.
-Blocking attacks will increase the damage of your next attack.
-
 ## Honor Duel
 Hitting an enemy applies Honor Duel to the user, linking them to their target.
 
