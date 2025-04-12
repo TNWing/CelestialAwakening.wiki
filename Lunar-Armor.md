@@ -18,7 +18,9 @@ Grants the player various buffs depending on the moon phase.
 * Full Moon
   * Drastically increased movement speed
 * Half Moon
+  * Refunds a portion of materials used in villager trades.
 * New Moon
+  * Increased luck while fishing.
 
 ## Orbiter
 When attacked, summon a comet that follows the wearer.
