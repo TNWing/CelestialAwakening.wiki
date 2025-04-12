@@ -23,7 +23,7 @@ Cooldown of 10 seconds
 ## Star Gazer
 Apply glowing to attackers.
 
-If the attacker is immune to glowing, heal 0.1 HP.
+If the attacker is immune to glowing, heal 0.2 HP.
 
 For each nearby glowing entity, gain additional damage reduction.
 
