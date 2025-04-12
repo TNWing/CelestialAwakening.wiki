@@ -16,7 +16,7 @@ Total: 10/2
 ## Blessed Night
 Grants the player various buffs depending on the moon phase.
 * Full Moon
-  * 
+  * Drastically increased movement speed
 * Half Moon
 * New Moon
 
