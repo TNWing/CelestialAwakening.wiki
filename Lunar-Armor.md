@@ -15,6 +15,10 @@ Total: 10/2
 # Full Set Effects
 ## Blessed Night
 Grants the player various buffs depending on the moon phase.
+* Full Moon
+* * 
+* Half Moon
+* New Moon
 
 ## Orbiter
 When attacked, summon a comet that follows the wearer.
