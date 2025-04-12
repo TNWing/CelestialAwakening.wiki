@@ -18,7 +18,7 @@ While in combat, channel the power of light.
 * If you are above half health, ignite nearby enemies and deal a burst of additional fire damage.
 * If below half health, reduce the duration of burning and glowing effects on nearby entities. You are healed based on the total time removed across all targets.
 
-Cooldown of 10 seconds
+Cooldown of 12 seconds
 
 ## Star Gazer
 Apply glowing to attackers.
