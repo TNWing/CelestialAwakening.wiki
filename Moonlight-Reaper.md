@@ -8,11 +8,9 @@ Attack Speed: 1.3
 
 ## Effects
 ### Crescent Strike/Crescent Wave
-Landing a fully charged attack will unleash a crescent strike (if the attack was a critical hit) or crescent wave (if the attack was not a critical hit).
+Executing a fully charged attack will launch a projectile based on the hit type: a vertical strike if the attack is a critical hit, or a horizontal wave otherwise.
 
-Strike and wave are short-range projectiles that can pierce enemies.
-
-Strike and wave have individual cooldowns of 4.5 seconds.
+Strike and Wave each have independent cooldowns of 4.5 seconds.
 
 ### Harvest Moon
 Kills restore hunger and saturation, and grant 1 Lunar Orb (up to 6).
