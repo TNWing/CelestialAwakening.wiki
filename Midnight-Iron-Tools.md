@@ -1,5 +1,5 @@
 # Summary
-Midnight iron tools are slightly worse than regular iron tools, but have higher durability and have extra abilities
+Midnight iron tools are slightly worse than regular iron tools, but have higher durability and have extra abilities.
 
 ## Effects
 ### Burn the Midnight Oil
