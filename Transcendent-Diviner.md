@@ -18,4 +18,4 @@ Targets will be afflicted with Celestial Beacon, spawning other transcendents ne
 With sufficient power, the diviner can burn the area surrounding its targets, igniting them and altering the nearby landscape.
 
 ### Age of Darkness
-With sufficient power, the diviner can seize control of the sun temporarily, causing a global decrease in sky light levels.
+With sufficient power, the diviner can seize control of the sun temporarily, causing a global decrease in sky light levels. This can cause hostile mobs to spawn regardless of time as well as prevent crops from growing.
