@@ -4,7 +4,7 @@ A bow with faster draw speed but weaker power and range. It has various abilitie
 ## Stats
 Base Damage: 87.5% of a regular bow.
 
-Charge Time: 0.75 seconds
+Draw Time: 0.75 seconds
 
 ## Effects
 ### Dangersense
