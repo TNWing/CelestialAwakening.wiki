@@ -14,7 +14,9 @@ Total: 14/4
 
 # Full Set Effects
 ## Honor Duel
-Hitting an enemy applies Honor Duel to the user, linking them to their target.
+Hitting an enemy creates an Honor Duel between the wearer and the target.
+
+Increases damage dealt to the linked enemy.
 
 Decreases damage taken from all other enemies.
 
