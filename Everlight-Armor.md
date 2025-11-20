@@ -2,11 +2,11 @@
 A defensive end-game armor upgraded from remnant armor, specializing against swarms of enemies.
 
 # Stats (Armor Points/Toughness)
-Helmet: 2/3
+Helmet: 3/3
 
 Chestplate: 6/2
 
-Leggings: 5/2
+Leggings: 6/2
 
 Boots: 2/3
 
