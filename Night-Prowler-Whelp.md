@@ -27,6 +27,13 @@ Fire Infusion
 Ice Infusion
 * Upon performing the leap, fires off two ice shards.
 
+### Vengeance
+Upon dying, causes one of the following effects depending on infusion
+
+Fire Infusion
+* Ignites the surrounding area.
+Ice Infusion
+* Damages stone-related blocks nearby.
 
 ## Drops
 * 15 XP
