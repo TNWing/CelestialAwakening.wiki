@@ -31,7 +31,9 @@ Fires off 2 crescents aimed to the left and right of the target. After a short d
 Fires off a series of rotating crescents that can disable shields.
 ### Phantom Strike (At least normal difficulty)
 After a certain HP threshold, passively spawns Moonlight Orbs that are launched in random directions. These orbs will decelerate until stationary.
+
 If a player gets near an orb, the orb will mimic Crescencia's basic attack to deal damage.
+
 On hard difficulty, this will also cause all other orbs in the area to spawn an aimed crescent.
 
 ## Drops
