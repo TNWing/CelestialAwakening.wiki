@@ -8,3 +8,6 @@ A group of elite fighters. They stand alone in the night, waiting for someone to
 
 # Night Prowlers
 Canine pack predators. Their mobility allows them to overwhelm their target.
+
+# Solmanders
+Strange giant creatures that reside near lava pools. Aggressive during the day.
