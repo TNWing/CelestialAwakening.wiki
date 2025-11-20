@@ -1,7 +1,7 @@
 # Summary
 Category: Potion
 
-Sources: Brewing
+Sources: Brewing a mundane potion with a sunstone.
 
 ## Effect
 Grants the following effects
