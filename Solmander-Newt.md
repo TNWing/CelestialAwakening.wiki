@@ -1,5 +1,5 @@
 # Summary
-A young solmander. Slow but powerful.
+A young solmander. More aggressive and dangerous during the day.
 
 ## Bio
 Faction: Solmander
