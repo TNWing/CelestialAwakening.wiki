@@ -18,6 +18,8 @@ Armor Toughness: 3
 Weak hitscan attack.
 ### Scorching Rays
 Summon rapidly spinning translucent rays. Once the rays stop spinning, they solidify and deal heavy damage.
+
+On higher difficulties, also creates orbs at the end of each ray.
 ### Solar Expansion
 Deals damage in multiple donut shaped areas in rapid succession. Applies Purging Light.
 
