@@ -1,5 +1,6 @@
 # Summary
-An upgraded version of the fluorescent bow.
+An upgraded version of the fluorescent bow. Obtained by using a shimmer cube and a netherite ingot in a smithing table.
+
 
 ## Stats
 Base Damage: 90% of a regular bow.
