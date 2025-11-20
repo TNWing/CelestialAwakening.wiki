@@ -1,7 +1,7 @@
 # Summary
-Category: Potion
+Category: Neutral Potion
 
-Sources: Brewing
+Sources: Brewing a thick potion with a moonstone.
 
 ## Effect
 Grants the following effects
