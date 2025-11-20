@@ -1,5 +1,5 @@
 # Summary
-A standard member of the pack. Works in small groups.
+A standard member of the pack. Often spawns in small groups.
 
 ## Bio
 Faction: Night Prowlers
