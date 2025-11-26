@@ -16,7 +16,7 @@ Armor Toughness: 1.5
 ## Abilities
 ### Basic Melee Attack
 ### Solar Beam
-After a short windup, creates a ray of damaging light that pierces entities.
+After a short windup, creates a ray of damaging light that ignites the area around its impact point.
 
 ## Drops
 * 25 XP
