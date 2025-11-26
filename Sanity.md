@@ -1,0 +1,11 @@
+# Sanity is a mechanic that can cause visual and auditory changes.
+
+## Increasing Sanity
+* Over time
+## Decreasing Sanity
+* Staring at the moon
+* Getting hit by a mob with the mark of haunting effect
+
+## Effects of Low Sanity
+* Random audio sounds that can take in the player's current environment
+* Causes certain mobs to appear as other mobs
