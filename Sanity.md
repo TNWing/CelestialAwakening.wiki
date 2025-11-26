@@ -1,4 +1,4 @@
-# Sanity is a mechanic that can cause visual and auditory changes.
+# Sanity is a survival mechanic that can cause visual and auditory changes.
 
 ## Increasing Sanity
 * Over time
