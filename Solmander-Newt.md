@@ -17,6 +17,8 @@ Armor Toughness: 1.5
 ### Basic Melee Attack
 ### Solar Beam
 After a short windup, creates a ray of damaging light that ignites the area around its impact point.
+### Conflagrate
+After a short windup, causes all nearby fires to spread to adjacent blocks. Also extends burning duration of entities in the area.
 
 ## Drops
 * 25 XP
