@@ -15,7 +15,7 @@ Armor Toughness: 1
 
 ## Abilities
 ### Infusion
-Can be infused with fire or ice, influencing its other abilities.
+Can rarely be infused with fire or ice, influencing its other abilities.
 ### Basic Melee Attack
 ### Shadow Leap
 Leaps at the target, dealing contact damage.
