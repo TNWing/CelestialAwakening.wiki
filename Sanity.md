@@ -7,5 +7,5 @@
 * Getting hit by a mob with the mark of haunting effect
 
 ## Effects of Low Sanity
-* Random audio sounds that can take in the player's current environment
+* Random audio sounds that can be influenced by the player's current environment
 * Causes certain mobs to appear as other mobs
