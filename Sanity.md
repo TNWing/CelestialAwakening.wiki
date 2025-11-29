@@ -1,7 +1,7 @@
 # Sanity is a survival mechanic that can cause visual and auditory changes.
 
 ## Increasing Sanity
-* Over time
+* Gradually increases over time
 ## Decreasing Sanity
 * Staring at the moon
 * Getting hit by a mob with the mark of haunting effect
