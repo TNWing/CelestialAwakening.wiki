@@ -29,5 +29,5 @@ Crop Drops
 * Sunstones
 
 Animal Drops
-* Sunstones
+* Life Fragments
 * Bones
