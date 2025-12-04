@@ -1,5 +1,5 @@
 # Summary
-A mid-game weapon made by combining an iron sword with 2 scorched stones in a smithing table.
+A basic mid-game weapon made by combining an iron sword with 2 scorched stones in a smithing table.
 
 ## Stats
 Damage: 11.5
