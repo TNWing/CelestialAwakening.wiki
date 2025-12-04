@@ -1,8 +1,9 @@
-A mid-game weapon made by smithing an iron sword with 2 scorched stones.
+# Summary
+A mid-game weapon made by combining an iron sword with 2 scorched stones in a smithing table.
 
-# Stats
-11.5 damage
+## Stats
+Damage: 11.5
 
-0.8 attack speed
+Attack Speed: 0.8
 
 Comes enchanted with fire aspect 2.
