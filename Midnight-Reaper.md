@@ -2,7 +2,7 @@
 A end-game weapon obtained by combining a moon scythe, a lunula rock, and a netherite ingot in a smithing table.
 
 ## Stats
-Damage: 7.5
+Damage: 7.8
 
 Attack Speed: 1.3
 
