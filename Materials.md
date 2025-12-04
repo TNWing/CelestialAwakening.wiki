@@ -17,5 +17,5 @@ Iron that has undergone a magical transformation.
 
 Converted from iron ingots left on the ground at midnight.
 
-#Scorched Stone
+# Scorched Stone
 Converted from dropping deepslate into lava.
