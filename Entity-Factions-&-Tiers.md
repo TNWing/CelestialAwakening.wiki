@@ -1,16 +1,26 @@
+# FACTIONS
 Many of the mobs can be classified under several groups
 
-# Transcendents
+## Transcendents
 Invaders from a distant point in space.
 
-# Phantom Knights
+## Phantom Knights
 A group of elite fighters. They stand alone in the night, waiting for someone to challenge them.
 
-# Night Prowlers
+## Night Prowlers
 Canine pack predators. Their mobility allows them to overwhelm their target.
 
-# Solmanders
+## Solmanders
 Strange giant creatures that reside near lava pools. Aggressive during the day.
 
-# Planetary Guardians
+## Planetary Guardians
 Powerful entities. Thought to be nothing more than myths, they have risen due to the disturbances in the world.
+
+# TIERS
+Enemies can also be roughly classified under the following tiers
+
+## Basic
+
+## Elite
+
+## Miniboss
