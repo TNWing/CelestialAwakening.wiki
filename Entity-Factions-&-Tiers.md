@@ -30,7 +30,7 @@ More advanced enemies. Typically, these mobs spawn only after some time in the w
 Vanilla Equivalents: Enderman, Piglin Brutes
 
 ## Elite
-Powerful enemies with varying mechanics.
+Powerful enemies with various mechanics.
 
 Vanilla Equivalents: Elder Guardian, Ravager
 
