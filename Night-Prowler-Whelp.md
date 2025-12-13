@@ -24,6 +24,7 @@ There is a chance the prowler will meld into the shadows and reappear behind the
 
 Fire Infusion
 * Upon reemerging from the shadows, deals a burst of fire damage to nearby entities.
+
 Ice Infusion
 * Upon performing the leap, fires off two ice shards.
 
@@ -32,6 +33,7 @@ Upon dying, causes one of the following effects depending on infusion
 
 Fire Infusion
 * Ignites the surrounding area.
+
 Ice Infusion
 * Damages stone-related blocks nearby.
 
