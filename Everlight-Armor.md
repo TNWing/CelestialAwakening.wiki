@@ -12,7 +12,7 @@ Boots: 3/3
 
 Total: 18/10
 
-Each piece grants an additional 1.5 max health.
+Each piece grants an additional 1.5 max health and 0.1 knockback resistance.
 
 # Full Set Effects
 ## Photon Cycle
