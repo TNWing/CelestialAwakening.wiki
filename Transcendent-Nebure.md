@@ -4,7 +4,7 @@ A mid-level ranged transcendent. Can be summoned in the world once the transcend
 ## Bio
 Faction: Transcendents
 
-Classification: Elite Enemy
+Classification: Advanced Enemy
 
 ## Stats
 Health: 60
