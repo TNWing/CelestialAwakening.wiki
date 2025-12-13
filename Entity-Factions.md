@@ -11,3 +11,6 @@ Canine pack predators. Their mobility allows them to overwhelm their target.
 
 # Solmanders
 Strange giant creatures that reside near lava pools. Aggressive during the day.
+
+# Planetary Guardians
+Powerful entities. Thought to be nothing more than myths, they have risen due to the disturbances in the world.
