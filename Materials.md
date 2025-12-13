@@ -19,3 +19,11 @@ Converted from iron ingots left on the ground at midnight.
 
 # Scorched Stone
 Converted from dropping deepslate into lava.
+
+# Gaia Plate
+Created by having an anvil fall onto these blocks stacked on top of each other.
+* Deepslate
+* Scorched Stone
+* Block of Iron
+* Scorched Stone
+* Deepslate
