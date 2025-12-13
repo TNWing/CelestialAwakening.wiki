@@ -21,17 +21,22 @@ Enemies can also be roughly classified under the following tiers
 
 ## Standard
 Basic enemies. Often, these are enemies that you should expect to find early on.
+
 Vanilla Equivalents: Zombies, Skeletons
 
 ## Advanced
 More advanced enemies. Typically, these mobs spawn only after some time in the world has passed.
+
 Vanilla Equivalents: Enderman, Piglin Brutes
 
 ## Elite
 Powerful enemies with varying mechanics.
+
 NOTE: While this is a separate tier from miniboss, the two tiers are close in design, with the main difference being stats and minibosses having a boss health bar.
+
 Vanilla Equivalents: Elder Guardian, Ravager
 
 ## Miniboss
 Powerful enemies with varying mechanics.
+
 Vanilla Equivalents: Elder Guardian, Ravager
