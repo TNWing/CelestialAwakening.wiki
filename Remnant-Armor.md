@@ -12,6 +12,7 @@ Boots: 2/0
 
 Total: 14/0
 
+Each piece grants an additional 0.1 knockback resistance.
 # Full Set Effects
 ## Collapse
 Critical hits will pull in nearby entities and deal splash damage.
