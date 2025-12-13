@@ -15,7 +15,7 @@ Armor Toughness: 6.5
 
 ## Abilities
 ### Shockwave
-Freezes and creates a shockwave along a line. The shockwave hits 3 times, with each hit slowing any entity in range. Only the third hit deals damage.
+Stops moving, creating a shockwave that covers a the area between the guardian and its target. The shockwave hits 3 times, with each hit slowing any entity in range. Only the third hit deals damage.
 
 ### Harden
 Creates a barrier, gaining 5 stacks of Harden. Each stack reduces incoming damage.
@@ -23,7 +23,6 @@ Creates a barrier, gaining 5 stacks of Harden. Each stack reduces incoming damag
 Upon losing all stacks, the core guardian will permanently receive increased damage.
 
 ### Shifting Plates
-
 Targets several blocks nearby to create tremors. Tremors will damage entities on top of the block.
 
 Destroying the block a tremor is will cause the tremor to cease, but will cause a burst of damage to be dealt to nearby entities. If the core guardian is hit by this burst, it will lose a stack of Harden.
