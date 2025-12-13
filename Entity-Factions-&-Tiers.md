@@ -19,7 +19,7 @@ Powerful entities. Thought to be nothing more than myths, they have risen due to
 # TIERS
 Enemies can also be roughly classified under the following tiers
 
-## Basic
+## Standard
 
 ## Elite
 
