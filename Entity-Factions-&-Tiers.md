@@ -17,7 +17,7 @@ Strange giant creatures that reside near lava pools. Aggressive during the day.
 Powerful entities. Thought to be nothing more than myths, they have risen due to the disturbances in the world.
 
 # TIERS
-Enemies can also be roughly classified under the following tiers
+Enemies can also be roughly classified under the following tiers. Each tier is accompanied by vanilla mobs that could be considered roughly the same threat level.
 
 ## Standard
 Basic enemies. Often, these are enemies that you should expect to find early on.
@@ -32,11 +32,9 @@ Vanilla Equivalents: Enderman, Piglin Brutes
 ## Elite
 Powerful enemies with varying mechanics.
 
-NOTE: While this is a separate tier from miniboss, the two tiers are close in design, with the main difference being stats and minibosses having a boss health bar.
-
 Vanilla Equivalents: Elder Guardian, Ravager
 
 ## Miniboss
-Powerful enemies with varying mechanics.
+Dangerous enemies with high stats. Their presence is signaled by the appearance of a boss bar.
 
-Vanilla Equivalents: Elder Guardian, Ravager
+Vanilla Equivalents: Ender Dragon
