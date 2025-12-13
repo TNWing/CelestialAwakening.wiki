@@ -8,3 +8,11 @@ The tools come enchanted with efficiency 2 and unbreaking 2. Furthermore, the to
 The tool breaks certain blocks much faster
 * Axe: logs
 * Pickaxe: non-ore blocks
+#### Upgrade Requirements
+* Sunstone
+* Moonstone
+
+### Sturdy
+The tool no longer loses durability when under 10% durability, but the bonus speed from Earthlink is reduced.
+#### Upgrade Requirements
+* 2 Lunar Scales
