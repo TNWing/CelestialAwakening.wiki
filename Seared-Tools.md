@@ -15,6 +15,6 @@ The tool breaks certain blocks much faster
 * Moonstone
 
 ### Sturdy
-The tool no longer loses durability when under 10% durability, but the bonus speed from Earthlink is reduced.
+The tool no longer loses durability when under 10% durability, but the bonus speed from Earthlink is reduced while under 10% durability.
 #### Upgrade Requirements
 * 2 Lunar Scales
