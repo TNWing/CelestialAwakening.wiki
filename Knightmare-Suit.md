@@ -2,16 +2,16 @@
 A balanced end-game armor upgraded from umbra armor using midnight iron, with a focus on dueling mobs.
 
 # Stats (Armor Points/Toughness)
-Helmet: 2/1
+Helmet: 3/1
 
-Chestplate: 5/1
+Chestplate: 6/1
 
 Leggings: 5/1
 
-Boots: 2/1
+Boots: 3/1
 
-Total: 14/4
-
+Total: 17/4
+Each piece grants an additional 0.1 knockback resistance.
 # Full Set Effects
 ## Honor Duel
 Hitting an enemy creates an Honor Duel between the wearer and the target.
