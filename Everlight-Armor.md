@@ -8,9 +8,9 @@ Chestplate: 6/2
 
 Leggings: 6/2
 
-Boots: 2/3
+Boots: 3/3
 
-Total: 14/10
+Total: 18/10
 
 Each piece grants an additional 1.5 max health.
 
