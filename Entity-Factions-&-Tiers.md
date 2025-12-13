@@ -17,17 +17,17 @@ Strange giant creatures that reside near lava pools. Aggressive during the day.
 Powerful entities. Thought to be nothing more than myths, they have risen due to the disturbances in the world.
 
 # TIERS
-Enemies can also be roughly classified under the following tiers. Each tier is accompanied by vanilla mobs that could be considered roughly the same threat level.
+Enemies can also be roughly classified under the following tiers. Each tier lists vanilla mobs that could be considered roughly the same threat level.
 
 ## Standard
-Basic enemies. Often, these are enemies that you should expect to find early on.
+Often, these are enemies that you should expect to find early on.
 
 Vanilla Equivalents: Zombies, Skeletons
 
 ## Advanced
-More advanced enemies. Typically, these mobs spawn only after some time in the world has passed.
+Typically, advanced mobs spawn only after some time in the world has passed.
 
-Vanilla Equivalents: Enderman, Piglin Brutes
+Vanilla Equivalents: Endermen, Piglin Brutes
 
 ## Elite
 Powerful enemies with various mechanics.
