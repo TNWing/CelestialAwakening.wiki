@@ -11,6 +11,7 @@ Leggings: 5/1
 Boots: 3/1
 
 Total: 17/4
+
 Each piece grants an additional 0.1 knockback resistance.
 # Full Set Effects
 ## Honor Duel
