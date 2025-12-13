@@ -2,15 +2,15 @@
 An early-game armor set made from sunstones.
 
 # Stats (Armor Points/Toughness)
-Helmet: 2/0
+Helmet: 2/1
 
-Chestplate: 2/0
+Chestplate: 2/1
 
-Leggings: 2/0
+Leggings: 2/1
 
-Boots: 1/0
+Boots: 1/1
 
-Total: 7/0
+Total: 7/4
 
 # Full Set Effects
 ## Rejuvenating Wave
