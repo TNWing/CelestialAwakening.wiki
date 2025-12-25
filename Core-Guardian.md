@@ -1,5 +1,5 @@
 # Summary
-A tough golem-like creature found close to the bottom of the world. (IS NOT FULLY IMPLEMENTED. AS SUCH, CURRENTLY DOES NOT SPAWN NATURALLY)
+A tough golem-like creature found close to the bottom of the world. Neutral, but will become aggressive towards players near the minimum build height. (IS NOT FULLY IMPLEMENTED. ENABLE SETTING IN CONFIG TO ALLOW NATURAL SPAWNING)
 
 ## Bio
 Faction: Planetary Guardians
@@ -30,5 +30,5 @@ Destroying the block a tremor is will cause the tremor to cease, but will cause 
 ## Drops
 * 80 XP
 * 8-10 Deepslate
-* 6-9 Coal
-* 0-3 Diamonds
+* 0-18 Coal
+* 0-6 Diamonds
