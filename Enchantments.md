@@ -1,4 +1,4 @@
 # Gaia Link
-## Applicable Items
+* ## Applicable Items
 
-## Effect
+* ## Effect
