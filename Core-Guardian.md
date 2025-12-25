@@ -29,6 +29,6 @@ Destroying the block a tremor is will cause the tremor to cease, but will cause 
 
 ## Drops
 * 80 XP
-* Deepslate
-* Coal
-* Diamonds
+* 8-10 Deepslate
+* 0-18 Coal
+* 0-6 Diamonds
