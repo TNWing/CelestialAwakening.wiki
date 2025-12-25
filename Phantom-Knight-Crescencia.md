@@ -16,6 +16,7 @@ Armor Toughness: 6
 ## Abilities
 ### Moon-blessed Plating
 Takes reduced damage while not attacking.
+
 Takes reduced damage when the attacker is far away.
 
 ### Slice
