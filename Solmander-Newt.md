@@ -22,5 +22,5 @@ After a short windup, causes all nearby fires to spread to adjacent blocks. Also
 
 ## Drops
 * 25 XP
-* Fire Charges
-* Blaze Powder
+* 2-4 Fire Charges
+* 1-2 Blaze Powder (during day)
