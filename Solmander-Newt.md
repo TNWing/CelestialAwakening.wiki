@@ -1,5 +1,5 @@
 # Summary
-A young solmander. More aggressive and dangerous during the day. (IS NOT FULLY IMPLEMENTED. AS SUCH, CURRENTLY DOES NOT SPAWN NATURALLY)
+A young solmander. More aggressive and dangerous during the day. (IS NOT FULLY IMPLEMENTED. ENABLE SETTING IN CONFIG TO ALLOW NATURAL SPAWNING)
 
 ## Bio
 Faction: Solmander
