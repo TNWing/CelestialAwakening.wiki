@@ -3,6 +3,7 @@ Many of the mobs can be classified under several groups
 
 ## Transcendents
 Invaders from a distant point in space.
+
 Members
 * [Asteron](https://github.com/TNWing/CelestialAwakening/wiki/Transcendent-Asteron)
 * [Astralite](https://github.com/TNWing/CelestialAwakening/wiki/Transcendent-Astralite)
