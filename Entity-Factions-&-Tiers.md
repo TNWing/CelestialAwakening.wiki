@@ -36,15 +36,10 @@ Often, these are enemies that you should expect to find early on.
 
 Vanilla Equivalents: Zombies, Skeletons
 
-## Advanced
-Typically, advanced mobs spawn only after some time in the world has passed.
-
-Vanilla Equivalents: Endermen, Piglin Brutes
-
 ## Elite
 Powerful enemies with various mechanics.
 
-Vanilla Equivalents: Elder Guardian, Ravager
+Vanilla Equivalents: Enderman, Elder Guardian, Ravager
 
 ## Miniboss
 Dangerous enemies with high stats. Their presence is signaled by the appearance of a boss bar.
