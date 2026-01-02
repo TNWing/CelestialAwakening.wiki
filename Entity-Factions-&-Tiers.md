@@ -13,6 +13,8 @@ Members
 ## Phantom Knights
 A group of elite fighters. They stand alone in the night, waiting for someone to challenge them.
 
+Members
+* [Crescencia](https://github.com/TNWing/CelestialAwakening/wiki/Phantom-Knight-Crescencia)
 ## Night Prowlers
 Canine pack predators. Their mobility allows them to overwhelm their target.
 
