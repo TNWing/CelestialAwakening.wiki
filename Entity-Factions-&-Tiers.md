@@ -15,8 +15,12 @@ A group of elite fighters. They stand alone in the night, waiting for someone to
 
 Members
 * [Crescencia](https://github.com/TNWing/CelestialAwakening/wiki/Phantom-Knight-Crescencia)
+
 ## Night Prowlers
 Canine pack predators. Their mobility allows them to overwhelm their target.
+
+Members
+* [Whelp](https://github.com/TNWing/CelestialAwakening/wiki/Night-Prowler-Whelp)
 
 ## Solmanders
 Strange giant creatures that reside near lava pools. Aggressive during the day.
